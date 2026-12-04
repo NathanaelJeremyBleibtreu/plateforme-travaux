@@ -17,3 +17,14 @@
 .view.is-expanded{z-index:1000;width:100vw}
 body.viewer-expanded{overflow:hidden}
 @media(max-width:520px){.view-actions{top:12px;left:12px;right:12px}.view-actions button{font-size:.8rem;padding:.55rem .65rem}.view-menu{top:66px;left:12px;max-width:calc(100% - 24px);max-height:calc(100% - 110px);padding:14px}.view-menu fieldset label{padding:9px 0}}
+
+.selection-settings{display:grid;gap:10px;border-top:1px solid var(--line);margin-top:20px;padding-top:18px;font-size:.875rem}
+.selection-settings label{line-height:1.5}.selection-settings output{float:right;color:var(--muted)}
+.selection-settings select{width:100%;min-height:44px;font:inherit;color:var(--ink);border:1px solid var(--line);border-radius:7px;background:white;padding:8px;min-width:0}
+.selection-settings input[type=range]{width:100%;accent-color:var(--blue)}.selection-settings button{font-size:.875rem}
+.object-panel{position:absolute;z-index:4;width:320px;max-width:calc(100% - 16px);max-height:calc(100% - 88px);overflow-y:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px;box-shadow:0 8px 24px #203b541c;color:var(--ink)}
+.object-head{display:flex;gap:10px;justify-content:space-between;align-items:center}.object-head h2{font-size:1rem;line-height:1.4}.object-head button{padding:0;min-width:44px;font-size:1.4rem}
+.object-actions{display:flex;gap:6px;margin-top:12px}.object-actions button{font-size:.85rem;flex:1;padding:.55rem .4rem}
+#object-details{font-size:.875rem;line-height:1.5}#object-details p{margin:12px 0 0}.object-dimensions{display:grid;grid-template-columns:1fr auto;gap:8px}.object-dimensions dd{margin:0;font-variant-numeric:tabular-nums;font-weight:bold}
+button:disabled{opacity:.5;cursor:default}select:focus-visible,input[type=range]:focus-visible{outline:3px solid #2d7abb;outline-offset:3px}
+@media(max-width:520px){.gesture{font-size:.7rem}.object-panel{font-size:.85rem}}
