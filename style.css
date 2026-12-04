@@ -28,3 +28,40 @@ body.viewer-expanded{overflow:hidden}
 #object-details{font-size:.875rem;line-height:1.5}#object-details p{margin:12px 0 0}.object-dimensions{display:grid;grid-template-columns:1fr auto;gap:8px}.object-dimensions dd{margin:0;font-variant-numeric:tabular-nums;font-weight:bold}
 button:disabled{opacity:.5;cursor:default}select:focus-visible,input[type=range]:focus-visible{outline:3px solid #2d7abb;outline-offset:3px}
 @media(max-width:520px){.gesture{font-size:.7rem}.object-panel{font-size:.85rem}}
+
+.correct-element{width:100%;margin-top:14px;font-size:.875rem}.agent-panel{position:absolute;z-index:5;right:16px;top:76px;bottom:56px;width:370px;max-width:calc(100% - 32px);overflow-y:auto;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:16px;box-shadow:0 8px 24px #203b541c;display:flex;flex-direction:column;gap:14px}.agent-panel[hidden]{display:none}.agent-panel #agent-status{font-size:.875rem;margin:0;color:var(--muted)}#agent-response{font-size:.9rem;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}#agent-response:empty{display:none}.agent-panel form{display:grid;gap:10px}.agent-panel label{font-size:.9rem;font-weight:bold}.agent-panel textarea{font:inherit;width:100%;min-height:110px;resize:vertical;border:1px solid var(--line);border-radius:7px;padding:10px;color:var(--ink)}.agent-panel textarea:focus-visible{outline:3px solid #2d7abb;outline-offset:2px}.agent-buttons{display:flex;gap:8px;flex-wrap:wrap}.agent-buttons button{flex:1;font-size:.875rem}.agent-panel>a{font-size:.875rem}.agent-panel .note{font-size:.8rem}#agent-undo{font-size:.875rem}@media(max-width:520px){.agent-panel{top:66px;bottom:44px;right:8px;max-width:calc(100% - 16px);padding:12px;gap:10px}.agent-panel textarea{min-height:90px}}
+
+.agent-files{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:12px;font-size:.875rem}.agent-files[hidden]{display:none}
+
+/* Shared sections keep the same controls on desktop and touch screens. */
+#project-details>summary{display:none}
+.menu-tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin:12px 0}
+.menu-tabs button{padding:8px 3px;font-size:.8rem}
+button.active{background:var(--blue);color:white}
+.mobile-dock,.touch-gesture{display:none}
+.mobile-plans{display:grid;gap:8px}
+.mobile-plans a{display:block;padding:12px;border:1px solid #cad6df;border-radius:7px;min-height:44px}
+.view-menu .object-head{position:sticky;top:-18px;background:white;z-index:1;padding:4px 0}
+@media(max-width:850px){
+ header{height:56px;padding:0 12px;gap:8px}header .project-name{display:none}header button{font-size:.85rem}
+ main{display:block}.view{height:calc(100dvh - 56px);min-height:300px;position:relative}
+ #project-details{background:white}#project-details>summary{display:block;padding:16px;cursor:pointer;font-weight:bold}
+ .view-actions{top:10px;left:10px;right:10px;justify-content:flex-end}.view-actions #toggle-view-menu{display:none}
+ .mobile-dock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;position:absolute;bottom:0;left:0;right:0;z-index:7;padding:8px 8px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid #c9d5df}
+ .mobile-dock button{min-height:48px;padding:8px 2px;font-size:.85rem}
+ .view-menu{top:auto;bottom:calc(72px + env(safe-area-inset-bottom));left:8px;right:8px;width:auto;max-width:none;max-height:48%;padding:12px;border-radius:14px;z-index:6;overscroll-behavior:contain}
+ .view-menu .menu-tabs{display:none}.view-menu .object-head{top:-12px;margin-bottom:8px}
+ .view-menu fieldset{margin-top:12px;padding-top:10px}.view-menu label{min-height:44px;align-items:center;margin:0;gap:10px}.view-menu input[type=checkbox],.view-menu input[type=radio]{width:22px;height:22px;flex-shrink:0}
+ .view-menu select,.agent-panel textarea{font-size:16px;min-height:48px}
+ .object-panel{left:8px!important;right:8px!important;top:auto!important;bottom:calc(72px + env(safe-area-inset-bottom))!important;width:auto;max-width:none;max-height:42%;border-radius:14px;overscroll-behavior:contain}
+ .object-panel .object-head{position:sticky;top:-14px;background:white;z-index:1}
+ .agent-panel{left:8px;right:8px;top:auto;bottom:calc(72px + env(safe-area-inset-bottom));width:auto;max-width:none;max-height:65%;border-radius:14px}
+ .gesture{bottom:calc(76px + env(safe-area-inset-bottom));font-size:.73rem;line-height:1.55;pointer-events:none}.desktop-gesture{display:none}.touch-gesture{display:inline}
+ .view:has(.view-menu:not([hidden])) .gesture,.view:has(.object-panel:not([hidden])) .gesture{display:none}
+ .view:fullscreen,.view.is-expanded{height:100dvh}
+}
+@media(max-width:850px) and (max-height:500px){
+ header{height:44px}.view{height:calc(100dvh - 44px);min-height:240px}
+ .view-menu,.object-panel{max-height:calc(100% - 88px);left:auto!important;right:8px!important;width:310px;max-width:calc(100% - 16px)}
+ .gesture{left:10px;text-align:left;width:230px}
+}

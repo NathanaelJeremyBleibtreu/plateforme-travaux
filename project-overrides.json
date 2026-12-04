@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "revision": 6,
+  "modelSha256": "276313d9f9a54f6c74d104dc8f2e87f85c7b94362482db5c4c137a448984fd05",
+  "elements": {},
+  "sync": {
+    "version": 2,
+    "networksFingerprint": "5084d2d3dfff931783deb7d4ffa51a0f274a7d10b9621872fb802acc2f6395b2",
+    "revision": 6,
+    "blenderSha256": "a6467123c2ba84efe40ff0d9593cb16a35649197a5bda5e2eeb7ec9c6c9530d3",
+    "glbSha256": "caa051ae565ad99763227f9f63606fb4cce754551e01c6146f39a984adf3ce84",
+    "artifacts": {
+      "glb": "./projet-synchronise.glb",
+      "plan": "./plan.png",
+      "elevations": "./elevations-projet.png",
+      "blender": "/fichiers/projet.blend",
+      "networks": "./reseaux-provisoires.glb",
+      "networksPlan": "./plan-reseaux.png"
+    }
+  }
+}

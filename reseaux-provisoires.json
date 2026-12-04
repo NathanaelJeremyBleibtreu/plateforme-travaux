@@ -1,0 +1,2197 @@
+{
+  "schemaVersion": 1,
+  "status": "Esquisse de réseaux : tracés et altimétries provisoires, aucun dimensionnement d’exécution.",
+  "routes": [
+    {
+      "id": "net_ef_source_c",
+      "label": "EF — arrivée repérée mur C",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          412,
+          135,
+          60
+        ],
+        [
+          412,
+          135,
+          18
+        ],
+        [
+          412,
+          264,
+          18
+        ],
+        [
+          300,
+          264,
+          18
+        ]
+      ],
+      "notes": "Arrivée encastrée sur le mur baignoire/douche : présence signalée par le propriétaire ; position exacte et EF/EC à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ef_source_a",
+      "label": "EF — ancien lavabo mur A",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          300,
+          266,
+          55
+        ],
+        [
+          300,
+          264,
+          18
+        ]
+      ],
+      "notes": "Ancien lavabo sur le mur du WC, vers le milieu : arrivée et évacuation signalées ; coordonnées et hauteur à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ef_collecteur",
+      "label": "EF — distribution vers petite pièce",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          300,
+          264,
+          18
+        ],
+        [
+          4,
+          264,
+          18
+        ],
+        [
+          4,
+          150,
+          18
+        ]
+      ],
+      "notes": "Distribution projetée en pied de mur. Traversée de E côté partie pleine nord, sans passage dans le caisson à galandage. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ef_ballon",
+      "label": "EF — alimentation du ballon",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          4,
+          264,
+          18
+        ],
+        [
+          4,
+          197,
+          18
+        ],
+        [
+          40.00000208616257,
+          197,
+          20.000001192092896
+        ]
+      ],
+      "notes": "Entrée du ballon : point témoin, raccords et groupe de sécurité à définir. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ec_depart",
+      "label": "EC — départ ballon et distribution",
+      "layer": "reseau_ec",
+      "pointsCm": [
+        [
+          44.00000208616257,
+          197,
+          25.000001192092896
+        ],
+        [
+          8,
+          197,
+          25
+        ],
+        [
+          8,
+          261,
+          25
+        ],
+        [
+          412,
+          261,
+          25
+        ]
+      ],
+      "notes": "Départ chaud depuis le ballon projeté. Cheminement en pied de mur, sous le bas de niche A2 ; traversée de E hors poche de galandage. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ef_vasque_grande",
+      "label": "EF — vasque grande",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          303.9999933242798,
+          264,
+          18
+        ],
+        [
+          303.9999933242798,
+          264,
+          55
+        ]
+      ],
+      "notes": "Attentes sous la vasque, hauteurs et raccords provisoires. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ef_vasque_petite",
+      "label": "EF — vasque petite",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          4,
+          264,
+          18
+        ],
+        [
+          4,
+          147,
+          18
+        ],
+        [
+          4,
+          147,
+          55
+        ]
+      ],
+      "notes": "Attentes côté mur D sous la petite vasque. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ef_baignoire",
+      "label": "EF — baignoire",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          412,
+          264,
+          18
+        ],
+        [
+          412,
+          192.00000476837158,
+          18
+        ],
+        [
+          412,
+          192.00000476837158,
+          75
+        ]
+      ],
+      "notes": "Mitigeur de baignoire : réservation de raccordement sur le mur C. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ef_douche_grande",
+      "label": "EF — douche grande",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          412,
+          192.00000476837158,
+          18
+        ],
+        [
+          412,
+          57,
+          18
+        ],
+        [
+          412,
+          57,
+          110
+        ]
+      ],
+      "notes": "Mitigeur de douche : position témoin, matériel et point d’eau final à préciser. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ef_douche_petite",
+      "label": "EF — douche petite",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          124,
+          264,
+          18
+        ],
+        [
+          124,
+          264,
+          110
+        ]
+      ],
+      "notes": "Mitigeur petite douche contre le mur A, implantation provisoire. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ec_vasque_grande",
+      "label": "EC — vasque grande",
+      "layer": "reseau_ec",
+      "pointsCm": [
+        [
+          309.9999933242798,
+          261,
+          25
+        ],
+        [
+          309.9999933242798,
+          261,
+          55
+        ]
+      ],
+      "notes": "Attentes sous la vasque, hauteurs et raccords provisoires. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ec_vasque_petite",
+      "label": "EC — vasque petite",
+      "layer": "reseau_ec",
+      "pointsCm": [
+        [
+          8,
+          261,
+          25
+        ],
+        [
+          8,
+          153,
+          25
+        ],
+        [
+          8,
+          153,
+          55
+        ]
+      ],
+      "notes": "Attentes côté mur D sous la petite vasque. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ec_baignoire",
+      "label": "EC — baignoire",
+      "layer": "reseau_ec",
+      "pointsCm": [
+        [
+          412,
+          261,
+          25
+        ],
+        [
+          412,
+          198.00000476837158,
+          25
+        ],
+        [
+          412,
+          198.00000476837158,
+          75
+        ]
+      ],
+      "notes": "Mitigeur de baignoire : réservation de raccordement sur le mur C. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ec_douche_grande",
+      "label": "EC — douche grande",
+      "layer": "reseau_ec",
+      "pointsCm": [
+        [
+          412,
+          198.00000476837158,
+          25
+        ],
+        [
+          412,
+          63,
+          25
+        ],
+        [
+          412,
+          63,
+          110
+        ]
+      ],
+      "notes": "Mitigeur de douche : position témoin, matériel et point d’eau final à préciser. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ec_douche_petite",
+      "label": "EC — douche petite",
+      "layer": "reseau_ec",
+      "pointsCm": [
+        [
+          130,
+          261,
+          25
+        ],
+        [
+          130,
+          261,
+          110
+        ]
+      ],
+      "notes": "Mitigeur petite douche contre le mur A, implantation provisoire. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_ef_wc",
+      "label": "EF — WC",
+      "layer": "reseau_ef",
+      "pointsCm": [
+        [
+          187.499990940094,
+          264,
+          18
+        ],
+        [
+          187.499990940094,
+          225,
+          18
+        ],
+        [
+          187.499990940094,
+          225,
+          55
+        ]
+      ],
+      "notes": "Alimentation du réservoir ou du WC-broyeur, produit non choisi. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_evac_collecteur",
+      "label": "EU — collecteur sous baignoire",
+      "layer": "reseau_evac",
+      "pointsCm": [
+        [
+          395,
+          255,
+          -8
+        ],
+        [
+          395,
+          195,
+          -8
+        ]
+      ],
+      "notes": "Évacuation principale signalée sous la nouvelle baignoire. Position, fil d’eau, diamètre et sens à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_evac_baignoire",
+      "label": "EU — baignoire",
+      "layer": "reseau_evac",
+      "pointsCm": [
+        [
+          381.000018119812,
+          195.00000476837158,
+          14
+        ],
+        [
+          381.000018119812,
+          195.00000476837158,
+          -8
+        ],
+        [
+          395,
+          195,
+          -8
+        ]
+      ],
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_evac_vasque_grande",
+      "label": "EU — vasque grande",
+      "layer": "reseau_evac",
+      "pointsCm": [
+        [
+          306.9999933242798,
+          264,
+          50
+        ],
+        [
+          306.9999933242798,
+          264,
+          -8
+        ],
+        [
+          395,
+          264,
+          -8
+        ],
+        [
+          395,
+          195,
+          -8
+        ]
+      ],
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_evac_vasque_petite",
+      "label": "EU — vasque petite",
+      "layer": "reseau_evac",
+      "pointsCm": [
+        [
+          4,
+          150,
+          50
+        ],
+        [
+          4,
+          150,
+          -8
+        ],
+        [
+          4,
+          255,
+          -8
+        ],
+        [
+          395,
+          255,
+          -8
+        ],
+        [
+          395,
+          195,
+          -8
+        ]
+      ],
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_evac_douche_grande",
+      "label": "EU — douche grande",
+      "layer": "reseau_evac",
+      "pointsCm": [
+        [
+          371,
+          60,
+          -2
+        ],
+        [
+          395,
+          60,
+          -8
+        ],
+        [
+          395,
+          195,
+          -8
+        ]
+      ],
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_evac_douche_petite",
+      "label": "EU — douche petite",
+      "layer": "reseau_evac",
+      "pointsCm": [
+        [
+          127,
+          230,
+          -2
+        ],
+        [
+          127,
+          255,
+          -8
+        ],
+        [
+          395,
+          255,
+          -8
+        ],
+        [
+          395,
+          195,
+          -8
+        ]
+      ],
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_evac_wc",
+      "label": "EU — WC — option à définir",
+      "layer": "reseau_evac",
+      "pointsCm": [
+        [
+          194.499990940094,
+          225,
+          18
+        ],
+        [
+          194.499990940094,
+          225,
+          -8
+        ],
+        [
+          395,
+          225,
+          -8
+        ],
+        [
+          395,
+          195,
+          -8
+        ]
+      ],
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Gravitaire ou broyeur : choix non arrêté. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_evac_ancien_lavabo",
+      "label": "EU — repère ancien lavabo",
+      "layer": "reseau_evac",
+      "pointsCm": [
+        [
+          300,
+          266,
+          55
+        ],
+        [
+          300,
+          266,
+          -8
+        ]
+      ],
+      "notes": "Ancien lavabo sur le mur du WC, vers le milieu : arrivée et évacuation signalées ; coordonnées et hauteur à relever. Raccordement à confronter à la conduite existante. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_elec_origine",
+      "label": "Électricité — origine à localiser",
+      "layer": "reseau_elec",
+      "pointsCm": [
+        [
+          85,
+          4,
+          230
+        ],
+        [
+          85,
+          4,
+          245
+        ],
+        [
+          145,
+          4,
+          245
+        ]
+      ],
+      "notes": "Origine de l’alimentation hors de la pièce à localiser ; ce point n’est pas un tableau électrique implanté. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_elec_interrupteur",
+      "label": "Électricité — interrupteur à droite de l’entrée",
+      "layer": "reseau_elec",
+      "pointsCm": [
+        [
+          145,
+          4,
+          245
+        ],
+        [
+          145,
+          4,
+          110
+        ]
+      ],
+      "notes": "Interrupteur confirmé à droite en entrant. Hypothèse : entrée par le couloir côté B ; porte non cotée, position à ajuster. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_elec_plafonnier_grand",
+      "label": "Électricité — plafonnier grande pièce",
+      "layer": "reseau_elec",
+      "pointsCm": [
+        [
+          145,
+          4,
+          245
+        ],
+        [
+          145,
+          60,
+          245
+        ],
+        [
+          300,
+          60,
+          245
+        ],
+        [
+          300,
+          135,
+          247
+        ]
+      ],
+      "notes": "Commande par l’interrupteur d’entrée. Passage au-dessus du châssis de galandage, hors de son caisson. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_elec_plafonnier_petit",
+      "label": "Électricité — plafonnier petite pièce",
+      "layer": "reseau_elec",
+      "pointsCm": [
+        [
+          85,
+          4,
+          245
+        ],
+        [
+          85,
+          180,
+          247
+        ],
+        [
+          85,
+          191,
+          244.88235294117646
+        ]
+      ],
+      "notes": "Éclairage de la seconde pièce : commande indépendante à définir ; altitude sous plafond plat puis pente. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_elec_miroir",
+      "label": "Électricité — miroir lumineux de la vasque",
+      "layer": "reseau_elec",
+      "pointsCm": [
+        [
+          300,
+          135,
+          247
+        ],
+        [
+          306.9999933242798,
+          185,
+          247
+        ],
+        [
+          306.9999933242798,
+          264,
+          217
+        ],
+        [
+          306.9999933242798,
+          264,
+          185
+        ]
+      ],
+      "notes": "Alimentation du miroir lumineux côté vasque grande. Commande intégrée du miroir à préciser ; pas de miroir ancien réinstallé. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_elec_ballon",
+      "label": "Électricité — attente ballon",
+      "layer": "reseau_elec",
+      "pointsCm": [
+        [
+          85,
+          4,
+          245
+        ],
+        [
+          4,
+          4,
+          245
+        ],
+        [
+          4,
+          180,
+          247
+        ],
+        [
+          4,
+          198,
+          242
+        ],
+        [
+          40.00000208616257,
+          198,
+          25.000001192092896
+        ]
+      ],
+      "notes": "Attente dédiée au ballon : origine, protections et section à définir, aucun calibre validé. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_elec_seche_serviettes",
+      "label": "Électricité — sèche-serviettes provisoire",
+      "layer": "reseau_elec",
+      "pointsCm": [
+        [
+          85,
+          4,
+          245
+        ],
+        [
+          8,
+          4,
+          245
+        ],
+        [
+          8,
+          50,
+          245
+        ],
+        [
+          8,
+          50,
+          100
+        ]
+      ],
+      "notes": "Réservation 50 × 80 × 10 cm sur D côté couloir ; matériel, porte d’entrée et dégagements à vérifier. Aucun raccordement supposé au radiateur R existant. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    },
+    {
+      "id": "net_elec_broyeur",
+      "label": "Électricité — attente broyeur optionnel",
+      "layer": "reseau_elec",
+      "pointsCm": [
+        [
+          300,
+          135,
+          247
+        ],
+        [
+          219.49999928474426,
+          185,
+          247
+        ],
+        [
+          188.499990940094,
+          225,
+          230
+        ],
+        [
+          188.499990940094,
+          225,
+          45
+        ]
+      ],
+      "notes": "Option broyeur uniquement : attente indicative, aucune prise implantée. Appareil, volumes électriques et raccordement à vérifier. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "kind": "route",
+      "technical": true,
+      "editable": false
+    }
+  ],
+  "unknowns": [
+    "Positions et hauteurs exactes des arrivées et évacuations",
+    "Fil d’eau et possibilité de passage sous le sol",
+    "Diamètres, pentes, ventilation et accès de maintenance",
+    "Choix WC gravitaire ou broyeur et raccordement correspondant",
+    "Origine des circuits, protections, sections et cheminements réels",
+    "Volumes électriques des douches et caractéristiques des appareils",
+    "Porte d’entrée et débattement près du sèche-serviettes"
+  ],
+  "colors": {
+    "reseau_ef": "#1768b2",
+    "reseau_ec": "#c7443c",
+    "reseau_evac": "#2c8a61",
+    "reseau_elec": "#ad7800"
+  },
+  "electricalReferences": [
+    "https://www.legrand.fr/questions-frequentes/quelle-est-la-norme-nf-c-15-100-pour-la-salle-de-bain-en-2026",
+    "https://www.promotelec.com/professionnels/fiche/salle-de-bain-limitation-des-volumes-et-zones-par-des-parois-et-la-regle-du-contournement-horizontal/"
+  ],
+  "revision": 6,
+  "elements": [
+    {
+      "id": "net_ec_baignoire",
+      "label": "EC — baignoire",
+      "state": "Projet provisoire",
+      "notes": "Mitigeur de baignoire : réservation de raccordement sur le mur C. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          410.5,
+          196.5,
+          24.35
+        ],
+        "max": [
+          413.5,
+          261,
+          76.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        64.5,
+        52.15
+      ],
+      "currentBoundsCm": {
+        "min": [
+          410.5,
+          196.5,
+          24.35
+        ],
+        "max": [
+          413.5,
+          261,
+          76.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ec_douche_grande",
+      "label": "EC — douche grande",
+      "state": "Projet provisoire",
+      "notes": "Mitigeur de douche : position témoin, matériel et point d’eau final à préciser. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          410.5,
+          61.5,
+          24.35
+        ],
+        "max": [
+          413.5,
+          198,
+          111.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        136.5,
+        87.15
+      ],
+      "currentBoundsCm": {
+        "min": [
+          410.5,
+          61.5,
+          24.35
+        ],
+        "max": [
+          413.5,
+          198,
+          111.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ec_douche_petite",
+      "label": "EC — douche petite",
+      "state": "Projet provisoire",
+      "notes": "Mitigeur petite douche contre le mur A, implantation provisoire. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          128.5,
+          259.5,
+          25
+        ],
+        "max": [
+          131.5,
+          262.5,
+          111.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        3,
+        86.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          128.5,
+          259.5,
+          25
+        ],
+        "max": [
+          131.5,
+          262.5,
+          111.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ec_depart",
+      "label": "EC — départ ballon et distribution",
+      "state": "Projet provisoire",
+      "notes": "Départ chaud depuis le ballon projeté. Cheminement en pied de mur, sous le bas de niche A2 ; traversée de E hors poche de galandage. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          7.5404,
+          196.35,
+          23.5
+        ],
+        "max": [
+          413.5,
+          262.5,
+          26.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        405.9596,
+        66.15,
+        3
+      ],
+      "currentBoundsCm": {
+        "min": [
+          7.5404,
+          196.35,
+          23.5
+        ],
+        "max": [
+          413.5,
+          262.5,
+          26.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ec_vasque_grande",
+      "label": "EC — vasque grande",
+      "state": "Projet provisoire",
+      "notes": "Attentes sous la vasque, hauteurs et raccords provisoires. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          308.5,
+          259.5,
+          25
+        ],
+        "max": [
+          311.5,
+          262.5,
+          56.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        3,
+        31.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          308.5,
+          259.5,
+          25
+        ],
+        "max": [
+          311.5,
+          262.5,
+          56.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ec_vasque_petite",
+      "label": "EC — vasque petite",
+      "state": "Projet provisoire",
+      "notes": "Attentes côté mur D sous la petite vasque. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          6.5,
+          151.5,
+          24.35
+        ],
+        "max": [
+          9.5,
+          261,
+          56.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        109.5,
+        32.15
+      ],
+      "currentBoundsCm": {
+        "min": [
+          6.5,
+          151.5,
+          24.35
+        ],
+        "max": [
+          9.5,
+          261,
+          56.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_ballon",
+      "label": "EF — alimentation du ballon",
+      "state": "Projet provisoire",
+      "notes": "Entrée du ballon : point témoin, raccords et groupe de sécurité à définir. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          3.35,
+          195.5,
+          17.35
+        ],
+        "max": [
+          41.5,
+          264,
+          21.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        38.15,
+        68.5,
+        4.15
+      ],
+      "currentBoundsCm": {
+        "min": [
+          3.35,
+          195.5,
+          17.35
+        ],
+        "max": [
+          41.5,
+          264,
+          21.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_source_a",
+      "label": "EF — ancien lavabo mur A",
+      "state": "Projet provisoire",
+      "notes": "Ancien lavabo sur le mur du WC, vers le milieu : arrivée et évacuation signalées ; coordonnées et hauteur à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          298.5,
+          262.5,
+          16.5
+        ],
+        "max": [
+          301.5,
+          266.6491,
+          55.0351
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        4.1491,
+        38.5351
+      ],
+      "currentBoundsCm": {
+        "min": [
+          298.5,
+          262.5,
+          16.5
+        ],
+        "max": [
+          301.5,
+          266.6491,
+          55.0351
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_source_c",
+      "label": "EF — arrivée repérée mur C",
+      "state": "Projet provisoire",
+      "notes": "Arrivée encastrée sur le mur baignoire/douche : présence signalée par le propriétaire ; position exacte et EF/EC à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          298.5,
+          134.35,
+          16.5
+        ],
+        "max": [
+          412.65,
+          265.5,
+          60
+        ]
+      },
+      "geometryDimensionsCm": [
+        114.15,
+        131.15,
+        43.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          298.5,
+          134.35,
+          16.5
+        ],
+        "max": [
+          412.65,
+          265.5,
+          60
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_baignoire",
+      "label": "EF — baignoire",
+      "state": "Projet provisoire",
+      "notes": "Mitigeur de baignoire : réservation de raccordement sur le mur C. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          410.5,
+          190.5,
+          17.35
+        ],
+        "max": [
+          413.5,
+          264,
+          76.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        73.5,
+        59.15
+      ],
+      "currentBoundsCm": {
+        "min": [
+          410.5,
+          190.5,
+          17.35
+        ],
+        "max": [
+          413.5,
+          264,
+          76.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_collecteur",
+      "label": "EF — distribution vers petite pièce",
+      "state": "Projet provisoire",
+      "notes": "Distribution projetée en pied de mur. Traversée de E côté partie pleine nord, sans passage dans le caisson à galandage. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          2.5,
+          148.5,
+          16.5
+        ],
+        "max": [
+          300,
+          264.65,
+          19.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        297.5,
+        116.15,
+        3
+      ],
+      "currentBoundsCm": {
+        "min": [
+          2.5,
+          148.5,
+          16.5
+        ],
+        "max": [
+          300,
+          264.65,
+          19.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_douche_grande",
+      "label": "EF — douche grande",
+      "state": "Projet provisoire",
+      "notes": "Mitigeur de douche : position témoin, matériel et point d’eau final à préciser. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          410.5,
+          55.5,
+          17.35
+        ],
+        "max": [
+          413.5,
+          192,
+          111.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        136.5,
+        94.15
+      ],
+      "currentBoundsCm": {
+        "min": [
+          410.5,
+          55.5,
+          17.35
+        ],
+        "max": [
+          413.5,
+          192,
+          111.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_douche_petite",
+      "label": "EF — douche petite",
+      "state": "Projet provisoire",
+      "notes": "Mitigeur petite douche contre le mur A, implantation provisoire. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          122.5,
+          262.5,
+          18
+        ],
+        "max": [
+          125.5,
+          265.5,
+          111.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        3,
+        93.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          122.5,
+          262.5,
+          18
+        ],
+        "max": [
+          125.5,
+          265.5,
+          111.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_vasque_grande",
+      "label": "EF — vasque grande",
+      "state": "Projet provisoire",
+      "notes": "Attentes sous la vasque, hauteurs et raccords provisoires. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          302.5,
+          262.5,
+          18
+        ],
+        "max": [
+          305.5,
+          265.5,
+          56.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        3,
+        38.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          302.5,
+          262.5,
+          18
+        ],
+        "max": [
+          305.5,
+          265.5,
+          56.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_vasque_petite",
+      "label": "EF — vasque petite",
+      "state": "Projet provisoire",
+      "notes": "Attentes côté mur D sous la petite vasque. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          2.5,
+          145.5,
+          17.35
+        ],
+        "max": [
+          5.5,
+          264,
+          56.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        118.5,
+        39.15
+      ],
+      "currentBoundsCm": {
+        "min": [
+          2.5,
+          145.5,
+          17.35
+        ],
+        "max": [
+          5.5,
+          264,
+          56.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_ef_wc",
+      "label": "EF — WC",
+      "state": "Projet provisoire",
+      "notes": "Alimentation du réservoir ou du WC-broyeur, produit non choisi. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_ef",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          186,
+          223.5,
+          17.35
+        ],
+        "max": [
+          189,
+          264,
+          56.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        40.5,
+        39.15
+      ],
+      "currentBoundsCm": {
+        "min": [
+          186,
+          223.5,
+          17.35
+        ],
+        "max": [
+          189,
+          264,
+          56.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_elec_ballon",
+      "label": "Électricité — attente ballon",
+      "state": "Projet provisoire",
+      "notes": "Attente dédiée au ballon : origine, protections et section à définir, aucun calibre validé. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_elec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          3.5505,
+          3.55,
+          23.5
+        ],
+        "max": [
+          85,
+          199.5,
+          247.4457
+        ]
+      },
+      "geometryDimensionsCm": [
+        81.4495,
+        195.95,
+        223.9457
+      ],
+      "currentBoundsCm": {
+        "min": [
+          3.5505,
+          3.55,
+          23.5
+        ],
+        "max": [
+          85,
+          199.5,
+          247.4457
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_elec_broyeur",
+      "label": "Électricité — attente broyeur optionnel",
+      "state": "Projet provisoire",
+      "notes": "Option broyeur uniquement : attente indicative, aucune prise implantée. Appareil, volumes électriques et raccordement à vérifier. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_elec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          187,
+          134.6177,
+          43.5
+        ],
+        "max": [
+          300.2374,
+          226.5,
+          247.45
+        ]
+      },
+      "geometryDimensionsCm": [
+        113.2374,
+        91.8823,
+        203.95
+      ],
+      "currentBoundsCm": {
+        "min": [
+          187,
+          134.6177,
+          43.5
+        ],
+        "max": [
+          300.2374,
+          226.5,
+          247.45
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_elec_interrupteur",
+      "label": "Électricité — interrupteur à droite de l’entrée",
+      "state": "Projet provisoire",
+      "notes": "Interrupteur confirmé à droite en entrant. Hypothèse : entrée par le couloir côté B ; porte non cotée, position à ajuster. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_elec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          143.5,
+          2.5,
+          108.5
+        ],
+        "max": [
+          146.5,
+          5.5,
+          245
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        3,
+        136.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          143.5,
+          2.5,
+          108.5
+        ],
+        "max": [
+          146.5,
+          5.5,
+          245
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_elec_miroir",
+      "label": "Électricité — miroir lumineux de la vasque",
+      "state": "Projet provisoire",
+      "notes": "Alimentation du miroir lumineux côté vasque grande. Commande intégrée du miroir à préciser ; pas de miroir ancien réinstallé. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_elec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          287,
+          134.9376,
+          183.5
+        ],
+        "max": [
+          327,
+          265.5,
+          247.45
+        ]
+      },
+      "geometryDimensionsCm": [
+        40,
+        130.5624,
+        63.95
+      ],
+      "currentBoundsCm": {
+        "min": [
+          287,
+          134.9376,
+          183.5
+        ],
+        "max": [
+          327,
+          265.5,
+          247.45
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_elec_origine",
+      "label": "Électricité — origine à localiser",
+      "state": "Projet provisoire",
+      "notes": "Origine de l’alimentation hors de la pièce à localiser ; ce point n’est pas un tableau électrique implanté. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_elec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          84.55,
+          2.5,
+          230
+        ],
+        "max": [
+          146.5,
+          5.5,
+          246.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        61.95,
+        3,
+        16.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          84.55,
+          2.5,
+          230
+        ],
+        "max": [
+          146.5,
+          5.5,
+          246.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_elec_plafonnier_grand",
+      "label": "Électricité — plafonnier grande pièce",
+      "state": "Projet provisoire",
+      "notes": "Commande par l’interrupteur d’entrée. Passage au-dessus du châssis de galandage, hors de son caisson. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_elec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          144.55,
+          4,
+          244.55
+        ],
+        "max": [
+          306.5,
+          141.5,
+          248.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        161.95,
+        137.5,
+        3.95
+      ],
+      "currentBoundsCm": {
+        "min": [
+          144.55,
+          4,
+          244.55
+        ],
+        "max": [
+          306.5,
+          141.5,
+          248.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_elec_plafonnier_petit",
+      "label": "Électricité — plafonnier petite pièce",
+      "state": "Projet provisoire",
+      "notes": "Éclairage de la seconde pièce : commande indépendante à définir ; altitude sous plafond plat puis pente. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_elec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          78.5,
+          3.9949,
+          243.3823
+        ],
+        "max": [
+          91.5,
+          197.5,
+          247.4482
+        ]
+      },
+      "geometryDimensionsCm": [
+        13,
+        193.5051,
+        4.0659
+      ],
+      "currentBoundsCm": {
+        "min": [
+          78.5,
+          3.9949,
+          243.3823
+        ],
+        "max": [
+          91.5,
+          197.5,
+          247.4482
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_elec_seche_serviettes",
+      "label": "Électricité — sèche-serviettes provisoire",
+      "state": "Projet provisoire",
+      "notes": "Réservation 50 × 80 × 10 cm sur D côté couloir ; matériel, porte d’entrée et dégagements à vérifier. Aucun raccordement supposé au radiateur R existant. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_elec",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          6.5,
+          3.55,
+          90
+        ],
+        "max": [
+          85,
+          76.2,
+          245.45
+        ]
+      },
+      "geometryDimensionsCm": [
+        78.5,
+        72.65,
+        155.45
+      ],
+      "currentBoundsCm": {
+        "min": [
+          6.5,
+          3.55,
+          90
+        ],
+        "max": [
+          85,
+          76.2,
+          245.45
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_evac_baignoire",
+      "label": "EU — baignoire",
+      "state": "Projet provisoire",
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_evac",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          379.6,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          196.5,
+          14
+        ]
+      },
+      "geometryDimensionsCm": [
+        16.9,
+        3,
+        23.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          379.6,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          196.5,
+          14
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_evac_collecteur",
+      "label": "EU — collecteur sous baignoire",
+      "state": "Projet provisoire",
+      "notes": "Évacuation principale signalée sous la nouvelle baignoire. Position, fil d’eau, diamètre et sens à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_evac",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          393.5,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          255,
+          -6.5
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        61.5,
+        3
+      ],
+      "currentBoundsCm": {
+        "min": [
+          393.5,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          255,
+          -6.5
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_evac_douche_grande",
+      "label": "EU — douche grande",
+      "state": "Projet provisoire",
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_evac",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          370.6604,
+          58.6,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          196.5,
+          -0.6418
+        ]
+      },
+      "geometryDimensionsCm": [
+        25.8396,
+        137.9,
+        8.8582
+      ],
+      "currentBoundsCm": {
+        "min": [
+          370.6604,
+          58.6,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          196.5,
+          -0.6418
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_evac_douche_petite",
+      "label": "EU — douche petite",
+      "state": "Projet provisoire",
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_evac",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          125.6,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          255.9626,
+          -0.6387
+        ]
+      },
+      "geometryDimensionsCm": [
+        270.9,
+        62.4626,
+        8.8613
+      ],
+      "currentBoundsCm": {
+        "min": [
+          125.6,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          255.9626,
+          -0.6387
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_evac_ancien_lavabo",
+      "label": "EU — repère ancien lavabo",
+      "state": "Projet provisoire",
+      "notes": "Ancien lavabo sur le mur du WC, vers le milieu : arrivée et évacuation signalées ; coordonnées et hauteur à relever. Raccordement à confronter à la conduite existante. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_evac",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          298.5,
+          264.5,
+          -9.5
+        ],
+        "max": [
+          301.5,
+          267.5,
+          55
+        ]
+      },
+      "geometryDimensionsCm": [
+        3,
+        3,
+        64.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          298.5,
+          264.5,
+          -9.5
+        ],
+        "max": [
+          301.5,
+          267.5,
+          55
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_evac_vasque_grande",
+      "label": "EU — vasque grande",
+      "state": "Projet provisoire",
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_evac",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          305.6,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          265.4,
+          50
+        ]
+      },
+      "geometryDimensionsCm": [
+        90.9,
+        71.9,
+        59.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          305.6,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          265.4,
+          50
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_evac_vasque_petite",
+      "label": "EU — vasque petite",
+      "state": "Projet provisoire",
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_evac",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          2.6,
+          148.6,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          255.9333,
+          50
+        ]
+      },
+      "geometryDimensionsCm": [
+        393.9,
+        107.3333,
+        59.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          2.6,
+          148.6,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          255.9333,
+          50
+        ]
+      },
+      "annotationEditable": false
+    },
+    {
+      "id": "net_evac_wc",
+      "label": "EU — WC — option à définir",
+      "state": "Projet provisoire",
+      "notes": "Évacuation projetée vers le repère sous baignoire. Fil d’eau, pente, diamètre et ventilation à relever. Gravitaire ou broyeur : choix non arrêté. Tracé de repérage : diamètre graphique, altimétrie et implantation non dimensionnés.",
+      "dimensionsCm": null,
+      "transparentWall": false,
+      "technical": true,
+      "network": "reseau_evac",
+      "editable": false,
+      "baseBoundsCm": {
+        "min": [
+          193.1,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          226.4,
+          18
+        ]
+      },
+      "geometryDimensionsCm": [
+        203.4,
+        32.9,
+        27.5
+      ],
+      "currentBoundsCm": {
+        "min": [
+          193.1,
+          193.5,
+          -9.5
+        ],
+        "max": [
+          396.5,
+          226.4,
+          18
+        ]
+      },
+      "annotationEditable": false
+    }
+  ]
+}
