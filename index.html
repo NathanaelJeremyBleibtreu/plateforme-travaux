@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#213e60"><title>Travaux · Deux salles de bain en 3D</title><meta name="description" content="Maquette 3D interactive des deux salles de bain. Faites tourner la vue, zoomez et consultez le plan coté."><link rel="stylesheet" href="./style.css"><script type="module" src="./app.js"></script></head>
+<body>
+<header><a class="brand" href="./" aria-label="Accueil du visualiseur"><span class="brand-icon" aria-hidden="true">⌑</span> Travaux</a><span class="project-name">Deux salles de bain</span><button id="share" class="quiet">Copier le lien</button></header>
+<main>
+<section class="view" aria-label="Maquette 3D interactive">
+<div id="canvas" tabindex="0" aria-label="Vue 3D. Faites glisser pour tourner, utilisez la molette pour zoomer. Les boutons Vue d’ensemble et Vue de dessus permettent de changer de vue au clavier."></div>
+<div id="status" role="status">Chargement de la maquette…</div>
+<div class="viewbar" aria-label="Choisir le point de vue"><button data-view="iso" class="active" aria-pressed="true">Vue d’ensemble</button><button data-view="top" aria-pressed="false">Vue de dessus</button><button data-view="entry" aria-pressed="false">Depuis le couloir</button><button id="reset" title="Recentrer la maquette">Recentrer</button></div>
+<p class="gesture">Glisser pour tourner · Molette ou deux doigts pour zoomer</p>
+</section>
+<aside>
+<div><p class="date">Étude du 4 décembre 2026</p><h1>Un espace, <br>deux salles de bain.</h1><p class="intro">Explorez l’implantation et les passages dans une maquette à l’échelle.</p></div>
+<dl class="dimensions"><div><dt>Ensemble</dt><dd>416 × 270 cm</dd></div><div><dt>Petite pièce et couloir</dt><dd>170 cm</dd></div><div><dt>Cloison finie réservée</dt><dd>14,5 cm</dd></div><div><dt>Grande pièce</dt><dd>231,5 cm</dd></div></dl>
+<fieldset><legend>Afficher dans la maquette</legend><label><input type="checkbox" data-layer="murs" checked><span>Murs et cloison</span></label><label><input type="checkbox" data-layer="portes" checked><span>Porte intérieure et débattement</span></label><label><input type="checkbox" data-layer="circulation" checked><span>Rotation, transfert et trajets</span></label></fieldset>
+<div class="legend"><span><i class="swatch blue"></i>Équipements et douche</span><span><i class="swatch green"></i>Circulation étudiée</span><span><i class="swatch amber"></i>Espaces d’approche</span></div>
+<div class="actions"><button id="open-plan" class="primary">Consulter le plan coté</button><a href="./salles-de-bain.glb" download="salles-de-bain.glb">Télécharger le modèle GLB</a></div>
+<p class="note">Petite salle de bain sans WC, porte ouvrant vers l’intérieur. Cotes et équipements à confirmer. Cette étude ne constitue ni une validation PMR ni un plan d’exécution.</p>
+</aside>
+</main>
+<dialog id="plan"><div class="dialog-head"><h2>Plan d’implantation coté</h2><button id="close-plan" aria-label="Fermer le plan">Fermer</button></div><img src="./plan.png" alt="Plan coté des deux salles de bain : 170 cm à gauche, cloison de 14,5 cm, 231,5 cm à droite. La petite salle de bain ne comporte pas de WC et sa porte ouvre vers l’intérieur."><a href="./plan.png" target="_blank" rel="noopener">Ouvrir l’image en grand</a></dialog>
+<noscript><p>Activez JavaScript pour explorer la maquette. <a href="./plan.png">Consulter le plan coté</a>.</p></noscript>
+</body></html>

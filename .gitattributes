@@ -1,0 +1,4 @@
+# Generated Three.js bundle contains intentional whitespace in GLSL string literals.
+app.js -whitespace linguist-generated=true
+*.glb binary
+*.png binary
