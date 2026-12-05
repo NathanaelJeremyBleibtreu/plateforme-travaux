@@ -879,7 +879,7 @@
     "https://www.legrand.fr/questions-frequentes/quelle-est-la-norme-nf-c-15-100-pour-la-salle-de-bain-en-2026",
     "https://www.promotelec.com/professionnels/fiche/salle-de-bain-limitation-des-volumes-et-zones-par-des-parois-et-la-regle-du-contournement-horizontal/"
   ],
-  "revision": 6,
+  "revision": 7,
   "elements": [
     {
       "id": "net_ec_baignoire",
