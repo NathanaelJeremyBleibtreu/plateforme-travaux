@@ -42,3 +42,5 @@
 @media(min-width:1600px){.budget-browser{width:380px}.budget-browser-heading{padding:20px}#desktop-cost-home{padding:0 20px 20px}}
 .layer-tools{position:absolute;left:12px;bottom:10px;z-index:5;max-width:calc(100% - 24px);pointer-events:none}.layer-tools p{font-size:.68rem;line-height:1.4;color:var(--muted);background:#ffffffed;padding:5px 8px;border-radius:7px;margin:5px 0 0;max-width:480px}.layer-tools #network-options{pointer-events:auto}.pro-body #network-filter{width:auto;max-width:100%;font-size:.75rem;min-height:44px;background:white}.dial-choices{max-height:calc(100dvh - 200px);overflow-y:auto}.pro-plan [data-inspect]{cursor:pointer}.pro-plan [data-inspect]:hover{stroke-width:3}
 @media(max-width:850px){.layer-tools p{font-size:.6rem;max-width:270px}.layer-tools{left:8px;bottom:6px;max-width:calc(100% - 16px)}.pro-body #network-filter{font-size:.75rem}}
+
+#view-settings-dialog .check-label{margin:18px 0 12px;line-height:1.6;font-size:.9rem}#view-settings-dialog input[type=checkbox]{margin-top:3px}#view-settings-dialog .dialog-head h2{margin:0}.pro-body #view-settings-dialog{width:min(500px,calc(100vw - 24px))}
